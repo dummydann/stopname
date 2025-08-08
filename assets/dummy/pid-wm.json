@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "material": "12007273",
+    "description": "OCTANINE 500 IU",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-001",
+    "batch": "K448A22099"
+  },
+  {
+    "id": 2,
+    "material": "12009883",
+    "description": "METHYLPREDNISOLONE SERB INJ 125 MG(PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-001",
+    "batch": "8646303600"
+  },
+  {
+    "id": 3,
+    "material": "12009883",
+    "description": "METHYLPREDNISOLONE SERB INJ 125 MG(PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "8646303700"
+  },
+  {
+    "id": 4,
+    "material": "12002032",
+    "description": "EPINEPHRINE 0.1% INJ @ 30 AMP (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "8634406300"
+  },
+  {
+    "id": 5,
+    "material": "12002032",
+    "description": "EPINEPHRINE 0.1% INJ @ 30 AMP (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "8634405300"
+  },
+  {
+    "id": 6,
+    "material": "12009825",
+    "description": "AMINOPHYLLINE INJ 24 MG/ML (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "8630705200"
+  },
+  {
+    "id": 7,
+    "material": "12009825",
+    "description": "AMINOPHYLLINE INJ 24 MG/ML (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "7630702500"
+  },
+  {
+    "id": 8,
+    "material": "13028323",
+    "description": "DIPHENHYDRAMINE 10MG AMP@30 (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-002",
+    "batch": "7634214200"
+  },
+  {
+    "id": 9,
+    "material": "12009839",
+    "description": "CALCITRIOL 0.25 MCG @30 KPS (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-003",
+    "batch": "8682900100"
+  },
+  {
+    "id": 10,
+    "material": "12009839",
+    "description": "CALCITRIOL 0.25 MCG @30 KPS (PEHA)",
+    "sloc": 4,
+    "stype": "F04",
+    "pid_number": 7020000272,
+    "storage_bin": "FL-1-003",
+    "batch": "8682900100"
+  }
+]
